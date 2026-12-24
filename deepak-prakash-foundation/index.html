@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deepak Prakash Baskota Foundation</title>
+  <meta name="description" content="A non profit organization serving communities in Nepal through service, education and sharing knowledge.">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="claude:search" content="Website of the Deepak Prakash Baskota Foundation, a non profit organization in Lalitpur, Nepal. Pages for home, about, news and events, gallery, contact and a separate books page where publications can be ordered.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto+Slab:wght@500;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="w hw">
+    <a class="lb" href="#home" aria-label="Deepak Prakash Baskota Foundation, home">
+      <img src="assets/image-10.jpg" alt="Deepak Prakash Baskota Foundation">
+    </a>
+
+    <div class="bnm">Deepak Prakash<br>Baskota Foundation</div>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#news">News &amp; Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#books">Books</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="tools">
+      <button class="tb" id="tt" onclick="tgl()" aria-label="Switch light or dark theme"></button>
+
+      <button class="cartb" onclick="oc()" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 8h12l-1 12H7L6 8zM9 8a3 3 0 016 0"/>
+        </svg>
+        <span id="cn">0 items</span>
+      </button>
+
+      <button class="tb mnu" onclick="$('#nav').classList.toggle('open')" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="pg" id="p-home">
+    <section class="hero">
+      <div class="w">
+        <h1>Serving humanity is not just an act of kindness;<span>it is a responsibility we all share.</span></h1>
+        <p>The Deepak Prakash Baskota Foundation is a non profit organization working for the wellbeing of communities in Nepal.</p>
+        <div class="bt">
+          <a class="btn g" href="#about">About the foundation</a>
+          <a class="btn ol" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="w intro">
+        <div>
+          <div class="ey">Who we are</div>
+          <h2 class="ttl">A foundation committed to service</h2>
+          <p class="lead">We are a non profit organization based in Lalitpur, Nepal, working through service, education and the sharing of knowledge.</p>
+          <a class="btn" href="#about">Read more</a>
+        </div>
+
+        <div class="pil">
+          <div class="pi">
+            <span>01</span>
+            <div><b>Service</b><p>Standing with communities in need.</p></div>
+          </div>
+          <div class="pi">
+            <span>02</span>
+            <div><b>Education</b><p>Encouraging learning and reading for all.</p></div>
+          </div>
+          <div class="pi">
+            <span>03</span>
+            <div><b>Knowledge</b><p>Sharing ideas through our publications.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt">
+      <div class="w">
+        <div class="sh">
+          <div>
+            <div class="ey">News &amp; Events</div>
+            <h2 class="ttl">Latest from the foundation</h2>
+          </div>
+          <a class="lk" href="#news">All news →</a>
+        </div>
+        <div class="news" id="hn"></div>
+      </div>
+    </section>
+
+    <section class="pub">
+      <div class="w pg2">
+        <div class="pcv" role="img" aria-label="Book cover"></div>
+        <div>
+          <div class="ey" style="color:var(--gold)">Publications</div>
+          <h2>Books from the foundation</h2>
+          <p>Our publications are shared with readers through our bookstore, available in Nepali and English.</p>
+          <a class="btn g" href="#books">Visit the bookstore</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pg" id="p-about">
+    <div class="ban">
+      <div class="w">
+        <div class="crumb"><a href="#home">Home</a> / About</div>
+        <h1>About the foundation</h1>
+        <p>A non profit organization dedicated to serving people and sharing knowledge.</p>
+      </div>
+    </div>
+
+    <section class="sec">
+      <div class="w two">
+        <div>
+          <div class="ey">Who we are</div>
+          <h2 class="ttl" style="margin-bottom:14px">Service is our responsibility</h2>
+          <p>The Deepak Prakash Baskota Foundation is a non profit organization based in Lalitpur, Nepal. We believe that serving humanity is a responsibility shared by all of us, and our work is guided by that belief.</p>
+          <p>Alongside our community work, the foundation publishes books and makes them available to readers through its bookstore.</p>
+        </div>
+        <div class="pic" role="img" aria-label="Photograph"></div>
+      </div>
+    </section>
+
+    <section class="sec alt">
+      <div class="w">
+        <div class="ey">Purpose</div>
+        <h2 class="ttl" style="margin-bottom:26px">Mission, vision and values</h2>
+        <div class="vals">
+          <div class="val">
+            <span>MISSION</span>
+            <h3>Serve communities</h3>
+            <p>To work for the wellbeing of people and communities across Nepal.</p>
+          </div>
+          <div class="val">
+            <span>VISION</span>
+            <h3>A caring society</h3>
+            <p>A Nepal where service, learning and compassion are part of everyday life.</p>
+          </div>
+          <div class="val">
+            <span>VALUES</span>
+            <h3>Integrity and care</h3>
+            <p>Transparency, respect and responsibility in everything we do.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pg" id="p-news">
+    <div class="ban">
+      <div class="w">
+        <div class="crumb"><a href="#home">Home</a> / News &amp; Events</div>
+        <h1>News &amp; Events</h1>
+        <p>Updates and events from the foundation.</p>
+      </div>
+    </div>
+    <section class="sec">
+      <div class="w">
+        <div class="news" id="nl"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pg" id="p-gallery">
+    <div class="ban">
+      <div class="w">
+        <div class="crumb"><a href="#home">Home</a> / Gallery</div>
+        <h1>Gallery</h1>
+        <p>Moments and publications from the foundation.</p>
+      </div>
+    </div>
+    <section class="sec">
+      <div class="w">
+        <div class="gal" id="gl"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="pg" id="p-books">
+    <div class="ban">
+      <div class="w">
+        <div class="crumb"><a href="#home">Home</a> / Books</div>
+        <h1>Foundation bookstore</h1>
+        <p>Browse and order our publications in Nepali and English.</p>
+      </div>
+    </div>
+
+    <div class="w shop">
+      <aside class="side" id="bs"></aside>
+      <div>
+        <div class="tbar">
+          <input id="q" placeholder="Search by title or author" aria-label="Search books">
+          <select id="fs" aria-label="Sort">
+            <option value="pop">Featured</option>
+            <option value="pa">Price: low to high</option>
+            <option value="pd">Price: high to low</option>
+          </select>
+          <span class="cnt" id="bc"></span>
+        </div>
+        <div class="grid" id="bg"></div>
+        <p id="none" style="display:none;color:var(--mut)">No books match your search.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg" id="p-contact">
+    <div class="ban">
+      <div class="w">
+        <div class="crumb"><a href="#home">Home</a> / Contact</div>
+        <h1>Contact us</h1>
+        <p>We would be glad to hear from you.</p>
+      </div>
+    </div>
+
+    <div class="w cg">
+      <div>
+        <div class="ic">
+          <b>Deepak Prakash Baskota Foundation</b>
+          <span>Lalitpur, Nepal</span>
+        </div>
+        <div class="ic">
+          <b>Email</b>
+          <span>info@example.org</span>
+        </div>
+        <div class="ic">
+          <b>Phone</b>
+          <span>+977 9851013022</span>
+        </div>
+
+        <div class="mapc">
+          <svg viewBox="0 0 400 220" aria-label="Map preview">
+            <rect width="400" height="220" fill="var(--tile)"/>
+            <g stroke="var(--bg)" stroke-width="12" fill="none" stroke-linecap="round">
+              <path d="M-10 70L410 45"/>
+              <path d="M-10 160L410 180"/>
+              <path d="M105 -10L135 230"/>
+              <path d="M295 -10L265 230"/>
+            </g>
+            <circle class="pulse" cx="200" cy="100" r="50" fill="#0b6b57"/>
+            <g transform="translate(200,100)">
+              <path d="M0 0c-18-25-28-38-28-53a28 28 0 0 1 56 0c0 15-10 28-28 53z" fill="#0b6b57"/>
+              <circle cy="-53" r="10" fill="#fff"/>
+            </g>
+          </svg>
+          <div>
+            <span>Lalitpur, Nepal</span>
+            <span>
+              <a class="lk" href="https://maps.app.goo.gl/1CsdJ5DXajKGvZHZ8" target="_blank" rel="noopener">Open in Google Maps</a>
+              &nbsp;
+              <a class="lk" href="https://www.google.com/maps/dir/?api=1&amp;destination=27.6621245,85.3199523" target="_blank" rel="noopener">Directions</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="fld">
+        <h2 class="ttl">Send us a message</h2>
+        <input id="cn1" placeholder="Your name" aria-label="Your name">
+        <input id="ce" placeholder="Email address" aria-label="Email">
+        <textarea id="cm" placeholder="How can we help?" aria-label="Message"></textarea>
+        <button class="btn" onclick="sendMsg()">Send message</button>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="w">
+    <div class="fg">
+      <div>
+        <div class="flg">
+          <img src="assets/image-10.jpg" alt="Deepak Prakash Baskota Foundation">
+        </div>
+        <p>A non profit organization serving communities in Nepal.</p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#news">News &amp; Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#books">Books</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p>Lalitpur, Nepal</p>
+        <a href="https://maps.app.goo.gl/1CsdJ5DXajKGvZHZ8" target="_blank" rel="noopener">View on Google Maps</a>
+        <p>info@example.org</p>
+      </div>
+    </div>
+
+    
+<div class="social-links">
+  <a
+    href="https://www.facebook.com/share/1ALjYse2Yn/?mibextid=wwXIfr"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Visit us on Facebook"
+    title="Facebook">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.018 10.125 11.925v-8.437H7.078v-3.488h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.953h-1.513c-1.49 0-1.956.93-1.956 1.885v2.283h3.328l-.532 3.488h-2.796v8.437C19.612 23.091 24 18.092 24 12.073Z"/>
+    </svg>
+  </a>
+
+  <a
+    href="https://www.youtube.com/@DeepakPrakashBaskotaFoundation"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Visit us on YouTube"
+    title="YouTube">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+    </svg>
+  </a>
+
+  <span>Follow us on social media</span>
+</div>
+
+
+    <div class="copy">
+      <span>© 2026 Deepak Prakash Baskota Foundation. Contact details are placeholders.</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="drw" id="dr">
+  <div class="dh">
+    <h3>Your cart</h3>
+    <button class="ib" onclick="oc()">Close ✕</button>
+  </div>
+  <div class="db" id="cb"></div>
+  <div class="tot" id="ct"></div>
+</aside>
+
+<div class="md" id="md" onclick="if(event.target===this)hide()"></div>
+<div class="toast" id="ts"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
